@@ -193,9 +193,9 @@ class Adafruit_HUSB238:
 
     def reset(self) -> None:
         """
-        Reset command to the HUSB238 device.
+        Send a hard reset command from the HUSB238 to the PD source.
         """
-        self._go_command = 0x01
+        self._go_command = 0b10000
 
     @property
     def voltage(self) -> int:
